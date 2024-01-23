@@ -1,4 +1,4 @@
-# DRPC Code Design
+# DRPC Data Models
 
 ## JSON-RPC Request object
 
